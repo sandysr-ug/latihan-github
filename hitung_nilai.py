@@ -4,7 +4,7 @@
 nilai = [80, 75, 90, 65]
 batas_lulus = 70
 
-rata_rata = sum(nilai) / 3
+rata_rata = sum(nilai) / len(nilai)
 
 print("Nilai:", nilai)
 print("Rata-rata:", round(rata_rata, 2))
