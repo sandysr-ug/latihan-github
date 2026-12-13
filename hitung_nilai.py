@@ -2,7 +2,7 @@
 # Menghitung rata-rata nilai dan status kelulusan mahasiswa.
 
 nilai = [80, 75, 90, 65]
-batas_lulus = 60
+batas_lulus = 70
 
 rata_rata = sum(nilai) / 3
 
